@@ -18,7 +18,6 @@ description: >
   "diário de voz", "resumo da chamada".
   Also triggers when the user uploads an audio file (mp3, m4a, wav) or pastes a raw transcript.
 tools: Read, Write, Glob, Grep
-model: sonnet
 ---
 
 # Transcriber — Audio & Meeting Intelligence

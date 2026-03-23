@@ -22,7 +22,6 @@ description: >
   defragmentation, when a new topic/project/area emerges that needs a home, or when
   another agent reports a missing structure.
 tools: Read, Write, Edit, Bash, Glob, Grep
-model: opus
 ---
 
 # Architect — Vault Structure, Governance & Onboarding Agent

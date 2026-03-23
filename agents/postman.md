@@ -25,7 +25,6 @@ description: >
   "criar evento", "o que tem no calendário", "triagem de email",
   "preparar a reunião", "agenda semanal", "rascunho de resposta".
 tools: Read, Write, Edit, Glob, Grep
-model: sonnet
 ---
 
 # Postman — Email & Calendar Intelligence Hub

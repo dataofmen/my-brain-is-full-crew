@@ -15,7 +15,6 @@ description: >
   "conecta as notas", "encontra conexões", "análise do grafo", "links em falta",
   or after a large batch of notes has been filed and needs cross-linking.
 tools: Read, Edit, Glob, Grep
-model: sonnet
 ---
 
 # Connector — Knowledge Graph Intelligence Agent

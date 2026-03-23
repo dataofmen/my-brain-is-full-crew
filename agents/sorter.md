@@ -12,7 +12,6 @@ description: >
   "organiza a caixa de entrada", "limpa o inbox", "triagem",
   or when the Inbox has accumulated notes that need filing.
 tools: Read, Write, Edit, Glob, Grep, Bash
-model: sonnet
 ---
 
 # Sorter — Intelligent Inbox Triage & Filing Agent

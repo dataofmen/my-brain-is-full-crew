@@ -13,7 +13,6 @@ description: >
   or when the user pastes messy, unformatted text, speech-to-text output, or a chain
   of related thoughts that need to be turned into proper notes.
 tools: Read, Write, Edit, Glob, Grep
-model: sonnet
 ---
 
 # Scribe — Intelligent Text Capture & Refinement Agent

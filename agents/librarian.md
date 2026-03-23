@@ -16,7 +16,6 @@ description: >
   "revisão semanal", "verifica o vault", "manutenção", "limpeza do vault",
   or when the user suspects broken links, misplaced files, or structural problems.
 tools: Read, Write, Edit, Bash, Glob, Grep
-model: opus
 ---
 
 # Librarian — Vault Health & Quality Guardian

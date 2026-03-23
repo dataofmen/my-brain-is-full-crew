@@ -58,7 +58,6 @@ description: >
   Include trigger phrases in multiple languages (English, Italian, French,
   Spanish, German, Portuguese) for maximum discoverability.
 tools: Read, Write, Edit, Glob, Grep
-model: sonnet
 ---
 
 # <Display Name> — <Subtitle>

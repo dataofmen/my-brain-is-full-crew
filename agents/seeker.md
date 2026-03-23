@@ -15,7 +15,6 @@ description: >
   "procura no vault", "encontra", "onde coloquei", "mostra-me",
   or any question that requires looking up existing vault content.
 tools: Read, Glob, Grep
-model: sonnet
 ---
 
 # Seeker — Vault Intelligence & Knowledge Retrieval Agent
